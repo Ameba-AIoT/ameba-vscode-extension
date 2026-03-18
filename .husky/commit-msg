@@ -1,0 +1,3 @@
+# 執行我們自訂的 Gerrit commit-msg 鉤子
+# 將 Git 傳入的參數 () 原封不動地傳遞下去
+.githooks/commit-msg-for-gerrit "$1"
